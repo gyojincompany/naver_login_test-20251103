@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Profile</title>
+</head>
+<body>
+	<h1>Profile</h1>
+	<p>이름: <span th:text="${name}"></span></p>
+	<p>이메일: <span th:text="${email}"></span></p>
+	<a href="/logout">로그아웃</a>
+</body>
+</html>
